@@ -2,6 +2,10 @@
 
 A YouTube homepage UI clone built using HTML5 and CSS3 to practice modern frontend development concepts.
 
+## Live Demo
+
+[View Live Website](https://anshultyagi-dev.github.io/youtube-clone/)
+
 ## Features
 
 - YouTube-inspired homepage layout
