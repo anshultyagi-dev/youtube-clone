@@ -304,3 +304,42 @@ body {
   position: relative;
   margin-bottom: 10px;
 }
+@media (max-width: 600px) {
+
+  .abc {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  body {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .right-section {
+    display: none;
+  }
+
+  .middle-section {
+    margin-left: 15px;
+    margin-right: 10px;
+    min-width: 0;
+  }
+
+  .input {
+    width: 0;
+    min-width: 0;
+  }
+
+  .music-button {
+    display: none;
+  }
+
+  .search-button {
+    width: 40px;
+    flex-shrink: 0;
+  }
+}
